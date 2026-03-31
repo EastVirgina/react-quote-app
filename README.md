@@ -1,16 +1,25 @@
-# React + Vite
+💡 Random Quote App - React Mini Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi web sederhana untuk menampilkan kutipan acak menggunakan **React.js** dan mengambil data dari **Public API**. Proyek ini dibuat untuk mempelajari dasar-dasar Hooks (`useState`, `useEffect`) dan *Asynchronous Fetching*.
 
-Currently, two official plugins are available:
+🚀 Demo
+Anda dapat melihat hasilnya secara langsung di sini:
+[👉 Klik di sini untuk melihat Demo](https://EastVirgina.github.io/react-quote-app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Fitur
+* 🔄 Mengambil kutipan acak secara real-time.
+* ⚡ Cepat dan ringan menggunakan **Vite**.
+* 📱 Responsif (tampilan menyesuaikan layar HP/Laptop).
+* 🎨 Styling bersih dengan CSS modern.
 
-## React Compiler
+🛠️ Teknologi yang Digunakan
+* **React 19**
+* **Vite** (Build tool)
+* **CSS3**
+* **DummyJSON API** (Sumber data)
+* **GitHub Pages** (Deployment)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📦 Cara Menjalankan Secara Lokal
+1. Clone repository ini:
+   ```bash
+   git clone [https://github.com/EastVirgina/react-quote-app.git](https://github.com/EastVirgina/react-quote-app.git)
